@@ -1,0 +1,14 @@
+- having
+- having a
+- drinking
+- drinking a
+- wanting
+- wanting a
+- needing
+- needing a
+- craving
+- craving a
+- downing
+- downing a
+- guzzling
+- guzzling a
