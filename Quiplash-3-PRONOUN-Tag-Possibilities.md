@@ -1,0 +1,56 @@
+- my
+- your
+- his
+- her
+- its
+- our
+       - your
+        - their
+        - our
+        - all
+        - all my
+        - all of my
+        - all your
+        - all of your
+        - any
+        - any of your
+        - anybody’s
+        - anyone’s
+        - each
+        - everybody’s
+        - everyone’s
+        - somebody
+        - someone
+        - somebody’s
+        - someone’s
+        - lots of
+        - a lot of
+        - many
+        - much
+        - nobody’s
+        - one
+        - one’s
+        - one another’s
+        - several
+        - some
+        - some of my
+        - some of your
+        - this
+        - that
+        - these
+        - those
+        - what
+        - whatever
+        - whichever
+        - whose
+        - who
+        - he
+        - she
+        - it
+        - we
+        - they
+        - you
+        - I
+        - I’ve got
+        - I got
+        - I have
