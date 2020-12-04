@@ -1,0 +1,13 @@
+- a
+- an
+- the
+- this
+- that
+- some
+- a lot of
+- a bunch of
+- a huge
+- a massive
+- a monster
+- a giant
+- a big
